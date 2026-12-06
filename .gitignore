@@ -1,0 +1,10 @@
+__pycache__/
+.idea/
+.gradio/
+flagged/
+*.sav
+week06_file_handling/myfile.txt
+week06_file_handling/data.csv
+week06_file_handling/data.xlsx
+week06_file_handling/data-columns.json
+week06_file_handling/data-index.json
